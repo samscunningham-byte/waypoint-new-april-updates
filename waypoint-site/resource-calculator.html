@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compensation Insights | Waypoint Strategy Partners</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: var(--color-primary-dark);
+        }
+
+        .document-wrapper {
+            max-width: 800px;
+            margin: 4rem auto;
+            background-color: var(--color-white);
+            color: var(--color-primary-dark);
+            padding: 4rem;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        @media print {
+
+            .navbar,
+            .footer,
+            .btn-print {
+                display: none !important;
+            }
+
+            body {
+                background-color: white !important;
+            }
+
+            .document-wrapper {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+                max-width: 100%;
+                border-radius: 0;
+            }
+        }
+
+        .doc-header {
+            border-bottom: 2px solid var(--color-primary-dark);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .doc-title {
+            color: var(--color-primary-dark);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .doc-meta {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .comp-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+        }
+
+        .comp-table th {
+            background-color: var(--color-primary-dark);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        .comp-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .comp-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .print-btn-container {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .insight-box {
+            padding: 1.5rem;
+            background-color: rgba(212, 175, 55, 0.1);
+            border-left: 4px solid var(--color-gold);
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" style="background-color: rgba(8, 31, 46, 0.95);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.png" alt="Waypoint Strategy Partners"
+                    class="logo-img"></a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="roles.html">Open Roles</a></li>
+                <li><a href="index.html#contact" class="btn btn-primary">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 100px;">
+        <div class="print-btn-container">
+            <button class="btn btn-primary btn-print" onclick="window.print()">Print / Save as PDF</button>
+        </div>
+
+        <main class="document-wrapper">
+            <header class="doc-header">
+                <div class="doc-meta">Waypoint Strategy Partners &middot; Data Report</div>
+                <h1 class="doc-title">Executive Compensation Matrix</h1>
+                <p>Q4 Market Analysis: Behavioral Health & Corporate Leadership Base Salaries.</p>
+            </header>
+
+            <div class="insight-box">
+                <strong>Executive Insight:</strong> Base salary is only one lever. A successfully negotiated six-figure
+                offer relies heavily on equity stakes, performance bonuses, signing bonuses, and severance agreements.
+                Never negotiate on base alone.
+            </div>
+
+            <h3 style="color: var(--color-primary-dark); margin-bottom: 1rem;">Behavioral Health & Addiction Treatment
+            </h3>
+            <table class="comp-table">
+                <thead>
+                    <tr>
+                        <th>Role Title</th>
+                        <th>Low End (Base)</th>
+                        <th>High End (Base)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chief Executive Officer (CEO)</td>
+                        <td>$220,000</td>
+                        <td>$350,000+</td>
+                    </tr>
+                    <tr>
+                        <td>Chief Operating Officer (COO)</td>
+                        <td>$180,000</td>
+                        <td>$260,000+</td>
+                    </tr>
+                    <tr>
+                        <td>Chief Clinical Officer (CCO)</td>
+                        <td>$150,000</td>
+                        <td>$220,000</td>
+                    </tr>
+                    <tr>
+                        <td>VP of Business Development</td>
+                        <td>$140,000</td>
+                        <td>$180,000 (Plus Commission)</td>
+                    </tr>
+                    <tr>
+                        <td>Executive / Regional Director</td>
+                        <td>$110,000</td>
+                        <td>$160,000</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <hr style="margin: 3rem 0; border: none; border-top: 1px solid #ddd;">
+
+            <div style="text-align: center;">
+                <h3 style="color: var(--color-primary-dark); margin-bottom: 1rem;">Are you leaving money on the table?
+                </h3>
+                <p style="margin-bottom: 1.5rem;">Let us evaluate your specific offer letter or assess your current
+                    compensation package. We negotiate on behalf of executives daily.</p>
+                <a href="mailto:samantha@waypointstrategypartners.com"
+                    style="display: inline-block; padding: 1rem 2rem; background-color: var(--color-primary-dark); color: white; text-decoration: none; border-radius: 4px; font-weight: 600;">Request
+                    Confidential Review</a>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="footer-logo">
+                <p>Navigate Recovery. Reignite Careers.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#about">About Samantha</a></li>
+                    <li><a href="index.html#services">Our Services</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                    <li><a href="roles.html">Job Openings</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Waypoint Strategy Partners. All rights reserved. | EIN: 41-2865578</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

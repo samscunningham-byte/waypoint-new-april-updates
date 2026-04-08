@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidate Portal | Waypoint Strategy Partners</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <style>
+        body {
+            background-color: var(--color-primary-dark);
+            color: white;
+        }
+
+        .page-hero {
+            padding-top: calc(var(--spacing-xl) + 40px);
+            background: linear-gradient(to bottom, var(--color-primary-dark), var(--color-primary));
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .portal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .paywall-container {
+            text-align: center;
+            padding: 4rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            margin-bottom: 4rem;
+        }
+
+        .templates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .template-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .template-card:hover {
+            border-color: var(--color-gold);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .template-card h3 {
+            color: var(--color-gold);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .viewer-container {
+            display: none;
+            background: #fff;
+            color: #333;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            text-align: left;
+        }
+
+        .viewer-container h1,
+        .viewer-container h2,
+        .viewer-container h3 {
+            color: var(--color-primary-dark);
+        }
+
+        .alert-success {
+            background: rgba(46, 204, 113, 0.1);
+            border: 1px solid #2ecc71;
+            color: #2ecc71;
+            padding: 1rem;
+            border-radius: var(--radius-sm);
+            margin-bottom: 2rem;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar" style="background-color: rgba(8, 31, 46, 0.95);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.png" alt="Waypoint Strategy Partners"
+                    class="logo-img"></a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="logout()" style="color: #ff6b6b;">Sign Out</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container portal-header">
+            <div>
+                <h1 class="hero-title" style="font-size: 2.5rem;">Welcome, <span id="user-name"
+                        class="text-accent"></span></h1>
+                <p>Your secure candidate portal.</p>
+            </div>
+            <div id="status-badge"></div>
+        </div>
+    </header>
+
+    <div class="container" style="padding-top: 3rem;">
+        <div id="success-msg" class="alert-success">Payment successful! You now have full access to all premium
+            templates.</div>
+
+        <!-- Paywall View -->
+        <div id="paywall-view" class="paywall-container" style="display: none;">
+            <h2 style="color: var(--color-white); margin-bottom: 1rem; font-size: 2rem;">Unlock Premium Strategy
+                Templates</h2>
+            <p style="color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto 2rem auto;">Gain immediate access
+                to our proprietary library of optimized CV structures, interview prep frameworks, and salary negotiation
+                scripts used by top executives.</p>
+            <div style="font-size: 2.5rem; color: var(--color-gold); font-weight: bold; margin-bottom: 2rem;">$49.00
+                <span style="font-size: 1rem; color: rgba(255,255,255,0.5); font-weight: normal;">Lifetime Access</span>
+            </div>
+            <button onclick="checkout()" class="btn btn-primary" style="font-size: 1.2rem; padding: 1rem 3rem;">Purchase
+                Access Now</button>
+
+            <!-- Local bypass for dev testing -->
+            <div style="margin-top: 2rem;">
+                <button onclick="simulatePayment()" class="btn"
+                    style="background: transparent; border: 1px dashed rgba(255,255,255,0.2); font-size: 0.8rem; color: #888;">[Dev
+                    Tool] Simulate Payment</button>
+            </div>
+        </div>
+
+        <!-- Dashboard View (Paid) -->
+        <div id="dashboard-view" style="display: none;">
+            <h2 style="margin-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 1rem;">
+                Template Library</h2>
+
+            <div class="templates-grid" id="templates-grid">
+                <!-- Templates populated by JS -->
+            </div>
+
+            <div class="viewer-container" id="markdown-viewer">
+                <button onclick="closeViewer()" class="btn btn-secondary" style="margin-bottom: 2rem;">&larr; Back to
+                    Library</button>
+                <div id="markdown-content"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Stripe script required for redirect -->
+    <script src="https://js.stripe.com/v3/"></script>
+    <script>
+        const API_URL = 'https://api.waypointstrategypartners.com/api'; // Update this to your production API URL
+        const token = localStorage.getItem('token');
+
+        // Replace with your live Stripe publishable key: pk_live_...
+        const stripe = Stripe('pk_live_51T1WbvACvLNSCgyQ2ES6spAITma7nC2U05A4CgRxJ5tYvFRJHJYX67FTmOEX0ebraTyRiyOsjQa7SE0ZXiYszxYd00Lg2iYN3E');
+
+        if (!token) {
+            window.location.href = 'login.html';
+        }
+
+        // Check for Stripe success redirect
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('success') === 'true') {
+            document.getElementById('success-msg').style.display = 'block';
+            // Force refresh of user data to get updated has_paid status
+            refreshProfile();
+        } else {
+            loadProfile();
+        }
+
+        async function loadProfile() {
+            try {
+                const res = await fetch(`${API_URL}/auth/profile`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+
+                if (res.ok) {
+                    const data = await res.json();
+                    const user = data.user;
+                    document.getElementById('user-name').textContent = user.name;
+
+                    if (user.has_paid === 1) {
+                        document.getElementById('status-badge').innerHTML = '<span style="background: rgba(212, 175, 55, 0.2); color: var(--color-gold); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold;">Premium Member</span>';
+                        document.getElementById('paywall-view').style.display = 'none';
+                        document.getElementById('dashboard-view').style.display = 'block';
+                        loadTemplates();
+                    } else {
+                        document.getElementById('status-badge').innerHTML = '<span style="background: rgba(255, 255, 255, 0.1); color: #ccc; padding: 0.5rem 1rem; border-radius: 20px;">Standard Tier</span>';
+                        document.getElementById('paywall-view').style.display = 'block';
+                        document.getElementById('dashboard-view').style.display = 'none';
+                    }
+                } else {
+                    logout();
+                }
+            } catch (err) {
+                console.error(err);
+                logout();
+            }
+        }
+
+        async function refreshProfile() {
+            // Wait a second for webhook to process before reloading profile
+            setTimeout(loadProfile, 1500);
+        }
+
+        async function loadTemplates() {
+            const res = await fetch(`${API_URL}/templates`, {
+                headers: { 'Authorization': `Bearer ${token}` }
+            });
+
+            if (res.ok) {
+                const data = await res.json();
+                const grid = document.getElementById('templates-grid');
+                grid.innerHTML = '';
+
+                data.templates.forEach(t => {
+                    const el = document.createElement('div');
+                    el.className = 'template-card';
+                    el.innerHTML = `<h3>📄 ${t.name}</h3><p style="font-size: 0.85rem; color: #888;">Markdown Document</p>`;
+                    el.onclick = () => viewTemplate(t.id);
+                    grid.appendChild(el);
+                });
+            }
+        }
+
+        async function viewTemplate(id) {
+            const res = await fetch(`${API_URL}/templates/${id}`, {
+                headers: { 'Authorization': `Bearer ${token}` }
+            });
+
+            if (res.ok) {
+                const markdownText = await res.text();
+                document.getElementById('templates-grid').style.display = 'none';
+
+                const viewer = document.getElementById('markdown-viewer');
+                viewer.style.display = 'block';
+                // Convert markdown to HTML using marked JS library
+                document.getElementById('markdown-content').innerHTML = marked.parse(markdownText);
+            } else {
+                alert('Session expired or access denied.');
+            }
+        }
+
+        function closeViewer() {
+            document.getElementById('markdown-viewer').style.display = 'none';
+            document.getElementById('templates-grid').style.display = 'grid';
+        }
+
+        async function checkout() {
+            const btn = document.querySelector('.btn-primary');
+            btn.textContent = 'Loading...';
+            btn.disabled = true;
+
+            try {
+                const res = await fetch(`${API_URL}/payments/create-checkout-session`, {
+                    method: 'POST',
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+
+                const session = await res.json();
+                if (session.url) {
+                    window.location.href = session.url;
+                } else {
+                    alert('Error preparing checkout.');
+                    btn.textContent = 'Purchase Access Now';
+                    btn.disabled = false;
+                }
+            } catch (e) {
+                console.error(e);
+                alert('Error connecting to Stripe.');
+                btn.textContent = 'Purchase Access Now';
+                btn.disabled = false;
+            }
+        }
+
+        // Developer utility to test without Stripe API keys
+        async function simulatePayment() {
+            const res = await fetch(`${API_URL}/payments/simulate-payment`, {
+                method: 'POST',
+                headers: { 'Authorization': `Bearer ${token}` }
+            });
+            if (res.ok) {
+                // Must get new JWT with has_paid = 1 to access templates
+                // For simplicity here, we just force a re-login usually, or we just reload profile
+                // Our backend /profile gets fresh data from DB directly, but JWT is stale.
+                // The template access route uses requirePayment which checks DB directly.
+                window.location.href = 'portal.html?success=true';
+            }
+        }
+
+        function logout() {
+            localStorage.removeItem('token');
+            localStorage.removeItem('user');
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+
+</html>

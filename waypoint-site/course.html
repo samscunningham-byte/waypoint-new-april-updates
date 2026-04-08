@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Comeback OS | Waypoint Strategy Partners</title>
+    <meta name="description"
+        content="Escape the stigma, accelerate your executive return. Master the repeatable systems to rebuild a six-figure career in recovery.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: var(--color-primary-dark);
+            color: white;
+            line-height: 1.6;
+        }
+
+        .sales-hero {
+            padding: calc(var(--spacing-xl) + 60px) 0 var(--spacing-xl) 0;
+            background: linear-gradient(to bottom, var(--color-primary-dark), var(--color-primary));
+            text-align: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pre-headline {
+            color: var(--color-gold);
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .sales-title {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .sales-subtitle {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 800px;
+            margin: 0 auto 2.5rem auto;
+        }
+
+        .cta-container {
+            margin: 2rem 0;
+        }
+
+        .btn-large {
+            padding: 1.2rem 3rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-radius: var(--radius-sm);
+            transition: all 0.3s;
+        }
+
+        .btn-large:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+        }
+
+        .sales-proof {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1rem;
+        }
+
+        /* Pillars Section */
+        .framework-section {
+            padding: var(--spacing-xl) 0;
+            background-color: var(--color-primary-dark);
+        }
+
+        .pillar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pillar-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2.5rem 2rem;
+            border-radius: var(--radius-lg);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-gold);
+        }
+
+        .pillar-number {
+            color: var(--color-gold);
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        /* Story Section */
+        .story-section {
+            padding: var(--spacing-xl) 0;
+            background: rgba(0, 0, 0, 0.2);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .story-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .story-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .story-highlight {
+            font-size: 1.5rem;
+            color: var(--color-gold);
+            font-weight: 600;
+            margin: 3rem 0;
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        .freedom-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+        }
+
+        .freedom-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            font-size: 1.2rem;
+        }
+
+        .freedom-list li::before {
+            content: '✦';
+            color: var(--color-gold);
+            margin-right: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* Challenges Section */
+        .challenges-section {
+            padding: var(--spacing-xl) 0;
+        }
+
+        .challenges-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .challenge-card {
+            background: rgba(255, 0, 0, 0.05);
+            border-left: 3px solid #ff4d4d;
+            padding: 1.5rem;
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+        }
+
+        .challenge-card h4 {
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .challenge-card p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* Modules Section */
+        .modules-section {
+            padding: var(--spacing-xl) 0;
+            background: linear-gradient(to bottom, rgba(8, 31, 46, 1), rgba(12, 45, 68, 1));
+        }
+
+        .module-list {
+            margin-top: 4rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .module-item {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+        }
+
+        .module-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: rgba(212, 175, 55, 0.2);
+            font-family: var(--font-heading);
+            line-height: 1;
+            min-width: 60px;
+        }
+
+        .module-content h3 {
+            color: var(--color-gold);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .module-content .module-subtitle {
+            font-weight: 600;
+            color: white;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .module-content p {
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .sales-title {
+                font-size: 2.5rem;
+            }
+
+            .module-item {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 1.5rem;
+            }
+        }
+
+        /* Guarantee Section */
+        .guarantee-box {
+            max-width: 800px;
+            margin: 4rem auto;
+            border: 2px dashed rgba(212, 175, 55, 0.4);
+            padding: 3rem;
+            text-align: center;
+            border-radius: var(--radius-lg);
+            background: rgba(212, 175, 55, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" style="background-color: rgba(8, 31, 46, 0.95);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="coaching.html">Coaching</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="course.html" style="color: var(--color-gold);">Course</a></li>
+                <li><a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1rem;">Candidate Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="sales-hero">
+        <div class="container" style="position: relative; z-index: 2;">
+            <span class="pre-headline">Executive Comeback OS</span>
+            <h1 class="sales-title">Escape the Stigma.<br><span class="text-accent">Accelerate Your Return.</span></h1>
+            <p class="sales-subtitle">Master the repeatable systems to rebuild a six-figure career in recovery. From
+                explaining gaps strategically to negotiating $120K+ salaries.</p>
+
+            <div class="cta-container">
+                <a href="#purchase" class="btn btn-primary btn-large">Join Executive Comeback OS Now</a>
+                <p class="sales-proof">My frameworks have helped executives just like you successfully navigate the
+                    complex return to competitive employment.</p>
+            </div>
+        </div>
+        <!-- Optional Background Accent -->
+        <div
+            style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 70%); z-index: 1; pointer-events: none;">
+        </div>
+    </header>
+
+    <!-- 4 Pillars Framework -->
+    <section class="framework-section">
+        <div class="container">
+            <h2 class="section-title center light">The 4-Pillar Framework</h2>
+            <p class="section-subtitle center">The effectiveness of Executive Comeback OS lies in its proprietary
+                structure.</p>
+
+            <div class="pillar-grid">
+                <div class="pillar-card">
+                    <span class="pillar-number">Phase 1</span>
+                    <h3 style="color: white; margin-bottom: 0.5rem;">Foundation & Alignment</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-weight: bold; margin-bottom: 1rem;">Build on Solid
+                        Ground</p>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.6);">Sustainable career growth starts with
+                        unshakeable clarity and aligning your professional goals with your recovery journey. Master the
+                        fundamentals
+                        that separate thriving executives from those who struggle—from conducting a comprehensive career
+                        inventory to
+                        packaging your expertise so it resonates with elite employers.</p>
+                </div>
+                <div class="pillar-card">
+                    <span class="pillar-number">Phase 2</span>
+                    <h3 style="color: white; margin-bottom: 0.5rem;">Narrative Mastery</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-weight: bold; margin-bottom: 1rem;">Create a Story That
+                        Connects</p>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.6);">When crafted correctly, your
+                        professional
+                        narrative becomes your 24/7 advocate. This pillar reveals the exact systems for repositioning
+                        your experience, explaining employment gaps strategically, and dominating LinkedIn to build a
+                        network of allies who are eager to hire you.</p>
+                </div>
+                <div class="pillar-card">
+                    <span class="pillar-number">Phase 3</span>
+                    <h3 style="color: white; margin-bottom: 0.5rem;">Transition Systems</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-weight: bold; margin-bottom: 1rem;">Turn Interviews
+                        into Offers</p>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.6);">Submitting applications without seeing
+                        interview conversions is an exercise in frustration. Master the Career GPS framework and
+                        outreach systems that transform casual conversations into executive job offers.</p>
+                </div>
+                <div class="pillar-card">
+                    <span class="pillar-number">Phase 4</span>
+                    <h3 style="color: white; margin-bottom: 0.5rem;">Re-entry & Ascension</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-weight: bold; margin-bottom: 1rem;">Negotiate with
+                        Confidence</p>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.6);">Your comeback depends on predictable
+                        placement, not luck. This pillar provides the complete re-entry system—from the first interview
+                        to navigating salary negotiations—along with the 90-day frameworks to solidify your new role and
+                        scale your career.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Story -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-content">
+                <h2 style="color: white; font-size: 2.5rem; margin-bottom: 2rem;">Hey Executive, it's Samantha.</h2>
+
+                <p>Rebuilding my career transformed everything for me. But I'll be straight with you—it wasn't always
+                    this way.</p>
+                <p>When I first returned to the workforce after treatment, I tried the "traditional" approach: sending
+                    out
+                    hundreds of resumes into the void, over-explaining my gaps, and sacrificing my worth just to get a
+                    foot in the door.</p>
+                <p>The result? I was underpaid, exhausted, and felt as if my past was holding my future hostage.</p>
+
+                <p><strong>That wake-up call changed everything.</strong> I became obsessed with finding a better way—a
+                    sustainable path to building a thriving executive career without sacrificing my recovery in the
+                    process.</p>
+                <p>Leveraging 17 years in global executive recruiting, I've spent years testing and refining a system
+                    that works. I developed a systematic approach (rooted in evidence-based IPS methodology) to
+                    reigniting careers that any professional can follow.</p>
+
+                <div class="story-highlight">
+                    "Now I'm on a mission to help professionals build careers that serve their lives (not the other way
+                    around)."
+                </div>
+
+                <p>Because I believe every executive in recovery deserves the freedom to control the 4 Ws:</p>
+                <ul class="freedom-list">
+                    <li>Work WHERE you are valued.</li>
+                    <li>Work with WHO respects your journey.</li>
+                    <li>Work on WHAT aligns with your purpose.</li>
+                    <li>Work WHENEVER it supports your well-being.</li>
+                </ul>
+
+                <p>Executive Comeback OS contains the exact systems I use to help clients secure six-figure roles. Now
+                    it's your turn to create that freedom for yourself.</p>
+
+                <div class="center" style="margin-top: 3rem;">
+                    <a href="#purchase" class="btn btn-primary btn-large">Get The Systems Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Challenges -->
+    <section class="challenges-section">
+        <div class="container">
+            <h2 class="section-title center light">The 9 Barriers You Need to Break</h2>
+            <p class="section-subtitle center">Most professionals in recovery struggle with these exact challenges.</p>
+
+            <div class="challenges-grid">
+                <div class="challenge-card">
+                    <h4>1. Controlling the Narrative</h4>
+                    <p>You deliver incredible value, but explaining your career gap or recovery journey to employers
+                        feels like a minefield.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>2. Identifying the Right Culture</h4>
+                    <p>You have valuable executive skills, but finding an employer whose culture supports your new
+                        lifestyle—and owning your worth—feels overwhelming.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>3. Rebuilding Your Network</h4>
+                    <p>You're trying to reconnect, but your LinkedIn engagement and professional relationships aren't
+                        reflecting your true capabilities.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>4. Time & Energy Management</h4>
+                    <p>It's difficult to manage an aggressive job search while maintaining your primary focus: your
+                        recovery.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>5. Executive Profile Optimization</h4>
+                    <p>You're stuck between formatting a resume and systematizing your outreach without sounding
+                        desperate.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>6. Lack of Clarity and Direction</h4>
+                    <p>The path forward feels foggy—deciding which roles to target, which industries to pivot to, and
+                        which goals actually matter now.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>7. Confidence and Imposter Syndrome</h4>
+                    <p>That nagging voice whispers, "Who am I to apply for this VP role?" even when you have the exact
+                        experience required.</p>
+                </div>
+                <div class="challenge-card">
+                    <h4>8. Interview Systems</h4>
+                    <p>You know preparation is key, but navigating modern behavioral interviews feels like a mystery.
+                    </p>
+                </div>
+                <div class="challenge-card">
+                    <h4>9. Salary Negotiation</h4>
+                    <p>Despite your qualifications, commanding the $120K+ compensation you deserve remains elusive
+                        because you feel you’ve lost leverage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modules Breakdown -->
+    <section class="modules-section">
+        <div class="container">
+            <h2 class="section-title center light" style="color: var(--color-gold);">Inside Executive Comeback OS</h2>
+            <p class="section-subtitle center" style="color: white;">Here is exactly what you will discover to overcome
+                those barriers.</p>
+
+            <div class="module-list">
+                <div class="module-item">
+                    <div class="module-number">01</div>
+                    <div class="module-content">
+                        <h3>Build Your Foundation</h3>
+                        <span class="module-subtitle">Career Inventory & The Relentless Mindset</span>
+                        <p>Start with crystal clarity. Master the Career Inventory framework to align your next role
+                            with your recovery,
+                            and develop the Relentless Executive Mindset that separates thriving leaders from the rest.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">02</div>
+                    <div class="module-content">
+                        <h3>Narrative Optimization</h3>
+                        <span class="module-subtitle">The Magnetic Story OS</span>
+                        <p>Transform your past into a powerful asset. The Magnetic Story OS helps you position, package,
+                            and pitch your experience and career gaps so employers see you as the obvious choice.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">03</div>
+                    <div class="module-content">
+                        <h3>The 90-Day Comeback Challenge</h3>
+                        <span class="module-subtitle">Consistent Job Search Systems</span>
+                        <p>Build unstoppable consistency with a proven 90-day job search system. Master the art of daily
+                            outreach, strategic networking, and compelling follow-ups that turn connections into
+                            interviews.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">04</div>
+                    <div class="module-content">
+                        <h3>LinkedIn OS</h3>
+                        <span class="module-subtitle">Turn Connections into Job Offers</span>
+                        <p>Unlock LinkedIn's potential with strategic profile optimization, reputation management, and
+                            engagement systems that build real relationships with decision-makers—not just recruiters.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">05</div>
+                    <div class="module-content">
+                        <h3>Executive Resume OS</h3>
+                        <span class="module-subtitle">Build a Document That Sells</span>
+                        <p>From high-impact summaries to quantified achievements, master the C-suite format. Learn to
+                            bypass ATS systems and highlight your leadership seamlessly.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">06</div>
+                    <div class="module-content">
+                        <h3>Interview Mastery OS</h3>
+                        <span class="module-subtitle">Close with Confidence</span>
+                        <p>Stop winging your interviews. Build an interview system with compelling answers to behavioral
+                            questions, the "Why You" framework, and strategies that work for panel and executive
+                            interviews.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">07</div>
+                    <div class="module-content">
+                        <h3>Salary Negotiation OS</h3>
+                        <span class="module-subtitle">Your Most Valuable Conversation</span>
+                        <p>Don't settle for less because of a gap. Equip yourself with data-driven compensation
+                            calculators, scripts for handling lowball offers, and frameworks to secure your true market
+                            value.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">08</div>
+                    <div class="module-content">
+                        <h3>Outreach & Networking OS</h3>
+                        <span class="module-subtitle">The Hidden Job Market</span>
+                        <p>Applying online is often a dead end—networking is your goldmine. Craft cold emails that get
+                            replies, build outreach sequences that convert, and tap into the hidden job market matrix.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">09</div>
+                    <div class="module-content">
+                        <h3>The Career GPS</h3>
+                        <span class="module-subtitle">Your Complete Transition Ecosystem</span>
+                        <p>Tie it all together with the Career GPS—the organized funnel that turns target companies
+                            into actual employment, including tracking sheets, follow-up automation, and pipeline
+                            management.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">10</div>
+                    <div class="module-content">
+                        <h3>The First 90 Days OS</h3>
+                        <span class="module-subtitle">Ascend and Solidify</span>
+                        <p>Master your executive re-entry from day one. This module includes onboarding checklists,
+                            stakeholder mapping, boundary setting, and the exact framework to establish immediate
+                            value without burning out.</p>
+                    </div>
+                </div>
+
+                <div class="module-item">
+                    <div class="module-number">11</div>
+                    <div class="module-content">
+                        <h3>Next Steps</h3>
+                        <span class="module-subtitle">Your Success Path Forward</span>
+                        <p>Turn your new role into long-term success. Get guidance on ongoing career coaching,
+                            mentorship, and scaling your strategic leadership impact.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Purchase Section -->
+    <section id="purchase" style="padding: 6rem 0; background-color: var(--color-primary-dark); text-align: center;">
+        <div class="container">
+            <div
+                style="max-width: 600px; margin: 0 auto; background: rgba(255,255,255,0.05); padding: 4rem 2rem; border-radius: var(--radius-lg); border: 2px solid var(--color-gold);">
+                <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1rem;">Level up your career now.</h2>
+                <div style="font-size: 3rem; color: var(--color-gold); font-weight: bold; margin-bottom: 2rem;">$49.00
+                </div>
+
+                <ul style="list-style: none; padding: 0; text-align: left; max-width: 300px; margin: 0 auto 3rem auto;">
+                    <li style="margin-bottom: 0.5rem;"><span
+                            style="color:var(--color-gold); margin-right: 10px;">✦</span> Self-paced course material
+                    </li>
+                    <li style="margin-bottom: 0.5rem;"><span
+                            style="color:var(--color-gold); margin-right: 10px;">✦</span> 11 comprehensive modules</li>
+                    <li style="margin-bottom: 0.5rem;"><span
+                            style="color:var(--color-gold); margin-right: 10px;">✦</span> Secure online portal access
+                    </li>
+                    <li style="margin-bottom: 0.5rem;"><span
+                            style="color:var(--color-gold); margin-right: 10px;">✦</span> Ready-to-use markdown
+                        templates</li>
+                    <li style="margin-bottom: 0.5rem;"><span
+                            style="color:var(--color-gold); margin-right: 10px;">✦</span> Career Transition Blueprint
+                    </li>
+                </ul>
+
+                <a href="login.html" class="btn btn-primary btn-large" style="display: block; width: 100%;">Create
+                    Account & Purchase Access</a>
+                <p style="margin-top: 1rem; font-size: 0.85rem; color: rgba(255,255,255,0.5);">You will be directed to
+                    create a Candidate Portal account before checking out securely via Stripe.</p>
+            </div>
+
+            <div class="guarantee-box">
+                <h3 style="color: white; margin-bottom: 1rem;">The Waypoint Guarantee</h3>
+                <p style="color: rgba(255,255,255,0.8); margin: 0;">You'll walk away with a complete system for building
+                    and scaling your comeback. The exact frameworks refined over 14 years. Implement the systems. Do the
+                    work. The results will follow.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Waypoint Strategy Partners</h3>
+                <p>Navigate Strategy. Reignite Careers.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#about">About</a>
+                <a href="coaching.html">Coaching</a>
+                <a href="training.html">Training</a>
+                <a href="course.html">Executive Comeback OS</a>
+            </div>
+            <div class="footer-bottom"
+                style="margin-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; font-size: 0.8rem; color: rgba(255,255,255,0.5);">
+                <p style="margin-bottom: 1rem;"><strong>*IMPORTANT: Earnings and Career Outcome Disclaimer</strong><br>
+                    While all systems are based on real client experiences, results are not typical and do not guarantee
+                    similar outcomes for you. Your results may vary based on your skills, experience, motivation, and
+                    external market factors. Waypoint Strategy Partners is an educational and strategic consulting firm.
+                    We do not guarantee job placement or specific financial success.</p>
+                <p>&copy; 2026 Waypoint Strategy Partners. All rights reserved. | EIN: 41-2865578</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

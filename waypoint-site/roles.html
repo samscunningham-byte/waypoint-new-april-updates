@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Active Roles | Waypoint Strategy Partners</title>
+    <meta name="description"
+        content="Current executive search openings and recruitment opportunities with Waypoint Strategy Partners.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Dark Mode Overrides (Inheriting from global update, but ensuring explicit consistency) -->
+    <style>
+        body {
+            background-color: var(--color-primary-dark);
+        }
+
+        .page-hero {
+            padding-top: calc(var(--spacing-xl) + 60px);
+            padding-bottom: var(--spacing-lg);
+            text-align: center;
+            background: linear-gradient(to bottom, var(--color-primary-dark), var(--color-primary));
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(white 1px, transparent 1px);
+            background-size: 50px 50px;
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" style="background-color: rgba(8, 31, 46, 0.95);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="logo-img">
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="roles.html" style="color: var(--color-gold);">Open Roles</a></li>
+                <li><a href="coaching.html">Coaching</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="course.html">Course</a></li>
+                <li><a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1rem;">Candidate Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="page-hero">
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 class="hero-title">Exclusive <span class="text-accent">Opportunities</span></h1>
+            <p class="hero-subtitle center" style="max-width: 800px; margin: 0 auto;">We are currently conducting
+                retained executive searches for the following leadership positions. Review our active mandates below.
+            </p>
+        </div>
+    </header>
+
+    <!-- Job Postings Section -->
+    <section class="section job-section">
+        <div class="container">
+            <div class="job-grid">
+
+                <!-- Job Card 1 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <span class="job-industry">Behavioral Health</span>
+                        <h2 class="job-title">Chief Operating Officer</h2>
+                    </div>
+                    <div class="job-meta-list">
+                        <div class="job-meta-item">
+                            <span class="icon">📍</span> <strong>Location:</strong> Hybrid (Chicago, IL based)
+                        </div>
+                        <div class="job-meta-item">
+                            <span class="icon">💰</span> <strong>Compensation:</strong> $180,000 - $220,000 + Equity
+                        </div>
+                        <div class="job-meta-item">
+                            <span class="icon">🏢</span> <strong>Model:</strong> Multi-site Outpatient Treatment
+                        </div>
+                    </div>
+                    <p class="job-description">
+                        Seeking a growth-minded COO to standardize scaling operations across 5 Midwest markets. Must
+                        have extensive experience with P&L management, compliance auditing, and opening de novo
+                        facilities in the substance use disorder space.
+                    </p>
+                    <button class="btn btn-primary full-width center apply-btn" data-role="Chief Operating Officer"
+                        style="text-align: center; cursor: pointer; border: none; width: 100%;">Apply Now</button>
+                </article>
+
+                <!-- Job Card 2 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <span class="job-industry">Addiction Treatment</span>
+                        <h2 class="job-title">VP of Business Development</h2>
+                    </div>
+                    <div class="job-meta-list">
+                        <div class="job-meta-item">
+                            <span class="icon">📍</span> <strong>Location:</strong> Fully Remote (National Travel)
+                        </div>
+                        <div class="job-meta-item">
+                            <span class="icon">💰</span> <strong>Compensation:</strong> $140,000 Base + Uncapped
+                            Commission
+                        </div>
+                        <div class="job-meta-item">
+                            <span class="icon">🏢</span> <strong>Model:</strong> Residential Inpatient
+                        </div>
+                    </div>
+                    <p class="job-description">
+                        We are sourcing a VP of BD to build and lead a national outreach team. The ideal candidate has
+                        an established Rolodex of behavioral health referents, EAP contacts, and union relationships,
+                        with a proven track record of driving significant census growth.
+                    </p>
+                    <button class="btn btn-primary full-width center apply-btn" data-role="VP of Business Development"
+                        style="text-align: center; cursor: pointer; border: none; width: 100%;">Apply Now</button>
+                </article>
+
+                <!-- Job Card 3 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <span class="job-industry">Clinical Leadership</span>
+                        <h2 class="job-title">Clinical Director</h2>
+                    </div>
+                    <div class="job-meta-list">
+                        <div class="job-meta-item">
+                            <span class="icon">📍</span> <strong>Location:</strong> On-site (Austin, TX)
+                        </div>
+                        <div class="job-meta-item">
+                            <span class="icon">💰</span> <strong>Compensation:</strong> $110,000 - $130,000
+                        </div>
+                        <div class="job-meta-item">
+                            <span class="icon">🏢</span> <strong>Model:</strong> PHP/IOP Program
+                        </div>
+                    </div>
+                    <p class="job-description">
+                        Partnering with a premier boutique facility seeking an independently licensed Clinical Director
+                        (LCSW, LPC, or LMFT). Will oversee a team of 8 therapists, ensure strict Joint Commission
+                        compliance, and manage curriculum development.
+                    </p>
+                    <button class="btn btn-primary full-width center apply-btn" data-role="Clinical Director"
+                        style="text-align: center; cursor: pointer; border: none; width: 100%;">Apply Now</button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Talent Pool Empty State Section -->
+    <section class="section talent-pool-section">
+        <div class="container">
+            <h2 class="section-title">Don't See the Right Fit?</h2>
+            <p class="section-subtitle" style="max-width: 600px; margin: 0 auto 2rem auto; color: var(--color-white);">
+                The majority of our retained C-level searches are strictly confidential and never publicly posted. If
+                you are a high-performing executive exploring new opportunities, join our private talent network.
+            </p>
+            <div style="max-width: 500px; margin: 0 auto;" class="contact-form">
+                <form id="form-talent-pool" action="https://formspree.io/f/xbdaanpr" method="POST"
+                    enctype="multipart/form-data">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <select name="industry_focus" required>
+                        <option value="" disabled selected>Primary Industry Focus</option>
+                        <option value="Executive Management">Executive Management (CEO/COO)</option>
+                        <option value="Business Development">Business Development / Sales</option>
+                        <option value="Clinical Leadership">Clinical Leadership</option>
+                        <option value="Other">Other Sector</option>
+                    </select>
+                    <!-- Formspree doesn't handle direct file uploads easily without paid plans usually, so we prompt for a LinkedIn link instead, which is safer for a free structure -->
+                    <input type="url" name="linkedin_url" placeholder="Your LinkedIn URL" required>
+                    <button type="submit" class="btn btn-primary full-width center">Submit Profile
+                        Confidentially</button>
+                    <p style="font-size: 0.8rem; color: #888; margin-top: 1rem; text-align: center;">Your information is
+                        kept strictly confidential.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="footer-logo">
+                <p>Navigate Recovery. Reignite Careers.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#about">About Samantha</a></li>
+                    <li><a href="index.html#services">Our Services</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                    <li><a href="roles.html">Job Openings</a></li>
+                    <li><a href="coaching.html">Coaching</a></li>
+                    <li><a href="training.html">Corporate Training</a></li>
+                    <li><a href="course.html">Online Course</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Waypoint Strategy Partners. All rights reserved. | EIN: 41-2865578</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+    <!-- Application Modal -->
+    <div id="applicationModal" class="modal" style="display:none; z-index: 9999;">
+        <div class="modal-content"
+            style="max-width: 600px; width: 90%; margin: 5% auto; background: var(--color-primary); border: 1px solid rgba(212,175,55,0.3); border-radius: var(--radius-lg); padding: 2.5rem; position: relative;">
+            <span class="close-application"
+                style="position: absolute; top: 1rem; right: 1.5rem; font-size: 1.8rem; cursor: pointer; color: var(--color-white); line-height: 1;">&times;</span>
+            <div class="modal-title"
+                style="color: var(--color-gold); font-family: var(--font-heading); font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem;">
+                Waypoint Strategy Partners</div>
+            <h2 style="color: var(--color-white); font-size: 1.8rem; margin-bottom: 0.25rem;">Apply for: <span
+                    id="modal-role-title" style="color: var(--color-gold);"></span></h2>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 2rem;">All applications are
+                reviewed in strictest confidence.</p>
+            <form id="form-application" style="display: flex; flex-direction: column; gap: 1rem;">
+                <input type="hidden" id="app-role" name="position">
+                <input type="text" name="name" placeholder="Full Name" required
+                    style="padding: 0.9rem 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--color-white); font-family: var(--font-body); font-size: 1rem;">
+                <input type="email" name="email" placeholder="Email Address" required
+                    style="padding: 0.9rem 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--color-white); font-family: var(--font-body); font-size: 1rem;">
+                <input type="tel" name="phone" placeholder="Phone Number"
+                    style="padding: 0.9rem 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--color-white); font-family: var(--font-body); font-size: 1rem;">
+                <input type="url" name="linkedin_url" placeholder="LinkedIn Profile URL" required
+                    style="padding: 0.9rem 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--color-white); font-family: var(--font-body); font-size: 1rem;">
+                <input type="url" name="resume_url" placeholder="Resume Link (Google Drive, Dropbox, etc.)"
+                    style="padding: 0.9rem 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--color-white); font-family: var(--font-body); font-size: 1rem;">
+                <textarea name="cover_note"
+                    placeholder="Brief cover note — why are you the right person for this role? (2-3 sentences)"
+                    rows="4"
+                    style="padding: 0.9rem 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--color-white); font-family: var(--font-body); font-size: 1rem; resize: vertical;"></textarea>
+                <button type="submit" class="btn btn-primary"
+                    style="width: 100%; font-size: 1.05rem; padding: 1rem;">Submit Application Confidentially</button>
+                <p id="app-form-msg"
+                    style="text-align: center; color: var(--color-gold); font-size: 0.9rem; display: none; margin-top: 0.5rem;">
+                </p>
+                <p style="text-align: center; color: rgba(255,255,255,0.4); font-size: 0.75rem;">🔒 Your information is
+                    kept strictly confidential.</p>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

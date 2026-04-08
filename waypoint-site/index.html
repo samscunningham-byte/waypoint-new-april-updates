@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waypoint Strategy Partners | Navigate Recovery. Reignite Careers.</title>
+    <meta name="description"
+        content="Waypoint Strategy Partners: Integrated recovery support services, strategic business consulting, and executive recruitment.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="logo-img">
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="roles.html">Open Roles</a></li>
+                <li><a href="coaching.html">Coaching</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="course.html">Course</a></li>
+                <li><a href="login.html" style="color: var(--color-gold);">Candidate Login</a></li>
+                <li><a href="#contact" class="btn btn-primary">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="star-field" id="starField"></div> <!-- JS will populate this -->
+        <div class="container hero-split">
+            <div class="hero-left">
+                <h1 class="hero-title">Navigate Strategy. <br><span class="text-accent">Reignite Careers.</span></h1>
+                <p class="hero-subtitle">Executive career coaching and strategic treatment center consulting. Integrated
+                    support for professionals rebuilding six-figure careers.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Start Your Journey</a>
+                    <a href="resources.html" class="btn btn-secondary">Free Resources</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="assets/hero_graphic.webp" alt="Career Ascension" class="hero-image"
+                    onerror="this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800';">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <!-- Process Section -->
+    <section id="process" class="section process-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">Navigating Your Transition is Simple</h2>
+                <p class="section-subtitle">Our evidence-based IPS methodology broken down into three actionable phases.
+                </p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="step-number">01</div>
+                    <h3>Discover & Assess</h3>
+                    <p>We begin with a comprehensive career inventory, evaluating your executive experience, strengths,
+                        and goals. We map out potential employment barriers and strategize disclosure.</p>
+                </div>
+                <div class="process-card">
+                    <div class="step-number">02</div>
+                    <h3>Reposition & Prepare</h3>
+                    <p>We rebuild your professional narrative. From optimizing your LinkedIn profile and C-level resume
+                        to mastering interview performance with recorded mock sessions.</p>
+                </div>
+                <div class="process-card">
+                    <div class="step-number">03</div>
+                    <h3>Execute & Ascend</h3>
+                    <p>We launch your targeted job search, leveraging our network and providing ongoing 1-on-1 support
+                        through negotiations, placement, and your critical first 90 days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container about-grid">
+            <div class="about-image-wrapper">
+                <img src="assets/headshot.png" alt="Samantha Cunningham" class="about-image">
+                <div class="experience-badge">
+                    <span class="years">15+</span>
+                    <span class="label">Years Experience</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">About Samantha Cunningham</h2>
+                <h3 class="role-title">Founder & Executive Career Strategist</h3>
+                <p>Employment is the #1 predictor of sustained recovery. Combining 17 years of executive recruiting
+                    expertise with evidence-based IPS methodology, I help professionals navigate the complex return to
+                    competitive employment.</p>
+                <p>At Waypoint Strategy Partners, we bridge the gap between treatment and sustainable success. Whether
+                    you are rebuilding your career or are a treatment center seeking to improve discharge outcomes, we
+                    act as your strategic partner.</p>
+                <ul class="values-list">
+                    <li><span class="check-icon">✓</span> Premium Executive Career Coaching</li>
+                    <li><span class="check-icon">✓</span> Treatment Center B2B Consulting</li>
+                    <li><span class="check-icon">✓</span> Integrated Recovery Support</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (Alternating Features Layout) -->
+    <section id="services" class="section services-section pt-xl pb-xl">
+        <div class="container">
+            <!-- Feature Block 1: B2C Executive Coaching (Image Left, Text Right) -->
+            <div class="feature-block">
+                <div class="feature-image-wrapper">
+                    <img src="assets/service_b2c.webp" alt="Executive Career Ascension" class="feature-image">
+                    <div class="feature-glow glow-teal"></div>
+                </div>
+                <div class="feature-text">
+                    <span class="feature-tag">B2C Services</span>
+                    <h2 class="section-title text-left">Executive Career Coaching</h2>
+                    <p class="feature-description">
+                        Premium coaching packages for professionals in recovery seeking competitive employment and
+                        rebuilding six-figure careers. We bring 17 years of global executive search expertise to your
+                        confidential career transition.
+                    </p>
+                    <ul class="feature-list">
+                        <li><span class="check-icon">✓</span> C-Suite Resume & LinkedIn Optimization</li>
+                        <li><span class="check-icon">✓</span> Strategic Employment Gap Disclosure</li>
+                        <li><span class="check-icon">✓</span> Reputation Management & Network Rebuilding</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary mt-4">Consultation Request</a>
+                </div>
+            </div>
+
+            <div class="feature-divider"></div>
+
+            <!-- Feature Block 2: B2B Treatment Consulting (Text Left, Image Right) -->
+            <div class="feature-block reverse">
+                <div class="feature-text">
+                    <span class="feature-tag">B2B Services</span>
+                    <h2 class="section-title text-left">Treatment Center Consulting</h2>
+                    <p class="feature-description">
+                        Employment is the #1 predictor of sustained recovery. We partner with elite treatment centers to
+                        design programmatic career services, train clinical staff, and measure long-term employment
+                        outcomes to strengthen facility accreditation.
+                    </p>
+                    <ul class="feature-list">
+                        <li><span class="check-icon">✓</span> IPS Methodology Integration</li>
+                        <li><span class="check-icon">✓</span> Clinical Staff Co-Training</li>
+                        <li><span class="check-icon">✓</span> Post-Discharge Employment Tracking</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary mt-4">Partner With Us</a>
+                </div>
+                <div class="feature-image-wrapper">
+                    <img src="assets/service_b2b.webp" alt="Treatment Center B2B Consulting" class="feature-image">
+                    <div class="feature-glow glow-gold"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ventures Portfolio (Logos) - HIDDEN as per Business Plan phased approach 
+    <section id="portfolio" class="section portfolio-section">
+        <div class="container">
+            <h2 class="section-title center">Our Ventures</h2>
+            <div class="logo-grid">
+                <div class="logo-card">
+                    <h4>Anchor House</h4>
+                    <p>Community-centered affordable housing</p>
+                </div>
+                <div class="logo-card">
+                    <h4>Serenity Point</h4>
+                    <p>Premium professional recovery housing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- Career Ascension Model Section -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">The Executive Comeback Model</h2>
+                <p class="section-subtitle">A clear, 4-tier progression to systematically rebuild your career and
+                    reclaim your professional narrative.</p>
+            </div>
+
+            <div class="pricing-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+
+                <!-- Level 1 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pillar-number"
+                            style="color: var(--color-gold); font-family: var(--font-heading); font-size: 1.2rem; display: block; margin-bottom: 0.5rem;">Level
+                            1: The Foundation</span>
+                        <h3 style="font-size: 1.5rem;">Executive Comeback OS</h3>
+                        <p class="pricing-target" style="margin-top: 1rem;">Self-paced systems, scripts, and structures
+                            to rebuild your career on your own schedule.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> 11 Comprehensive Video Modules</li>
+                        <li><span class="check-icon">✓</span> Premium Markdown Template Library</li>
+                        <li><span class="check-icon">✓</span> The 90-Day Transition Blueprint</li>
+                        <li class="timeline-note">Format: Self-Paced (DIY)</li>
+                    </ul>
+                    <a href="course.html" class="btn btn-secondary full-width">View Course</a>
+                </div>
+
+                <!-- Level 2 -->
+                <div class="pricing-card highlight">
+                    <div class="popular-badge">Accelerate Growth</div>
+                    <div class="pricing-header">
+                        <span class="pillar-number"
+                            style="color: var(--color-gold); font-family: var(--font-heading); font-size: 1.2rem; display: block; margin-bottom: 0.5rem;">Level
+                            2: The Acceleration</span>
+                        <h3 style="font-size: 1.5rem;">The Comeback Cohort</h3>
+                        <p class="pricing-target" style="margin-top: 1rem;">Master the systems alongside driven peers
+                            with direct access to Samantha's strategic feedback.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> Everything in Level 1</li>
+                        <li><span class="check-icon">✓</span> 8-Week Structured Group Program</li>
+                        <li><span class="check-icon">✓</span> Weekly Live Q&A and Strategy Calls</li>
+                        <li class="timeline-note">Format: Group Coaching (DWY)</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary full-width">Join Waitlist</a>
+                </div>
+
+                <!-- Level 3 -->
+                <div class="pricing-card premium">
+                    <div class="pricing-header">
+                        <span class="pillar-number"
+                            style="color: var(--color-gold); font-family: var(--font-heading); font-size: 1.2rem; display: block; margin-bottom: 0.5rem;">Level
+                            3: Executive Edge</span>
+                        <h3 style="font-size: 1.5rem;">Elite Strategy Partnership</h3>
+                        <p class="pricing-target" style="margin-top: 1rem;">Bespoke, confidential career architecture
+                            and reputation management for the C-Suite professional.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> Custom Resume & LinkedIn Rewriting</li>
+                        <li><span class="check-icon">✓</span> Private 1-on-1 Mock Interviews</li>
+                        <li><span class="check-icon">✓</span> Real-Time Salary Negotiation Support</li>
+                        <li class="timeline-note">Format: 1-on-1 Coaching (High Touch)</li>
+                    </ul>
+                    <a href="coaching.html" class="btn btn-secondary full-width">Apply for 1-on-1</a>
+                </div>
+
+                <!-- Level 4 -->
+                <div class="pricing-card"
+                    style="border: 1px solid rgba(93, 173, 226, 0.5); background: rgba(93, 173, 226, 0.05);">
+                    <div class="pricing-header">
+                        <span class="pillar-number"
+                            style="color: var(--color-teal); font-family: var(--font-heading); font-size: 1.2rem; display: block; margin-bottom: 0.5rem;">Level
+                            4: The Enterprise</span>
+                        <h3 style="font-size: 1.5rem;">Treatment Center Consulting</h3>
+                        <p class="pricing-target" style="margin-top: 1rem;">Systematizing clinical employment outcomes
+                            and transforming corporate culture at scale.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> IPS Methodology Integration</li>
+                        <li><span class="check-icon">✓</span> Clinical Staff Co-Training</li>
+                        <li><span class="check-icon">✓</span> Custom Corporate Workshops</li>
+                        <li class="timeline-note">Format: B2B Partnership (DFY)</li>
+                    </ul>
+                    <a href="training.html" class="btn btn-secondary full-width"
+                        style="border-color: var(--color-teal); color: var(--color-teal);">Partner With Us</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title center">Life & Leadership</h2>
+            <p class="section-subtitle center">Authentic connections, real moments, and the joy of living fully.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/gallery-1.jpg" alt="Leadership Moment 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery-2.jpg" alt="Leadership Moment 2">
+                </div>
+                <!-- Save photo: two people smiling at brick wall → assets/gallery-3.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-3.jpg" alt="Professional Connections">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery-4.png" alt="Leadership Moment 4">
+                </div>
+                <!-- Save photo: group at Magic Castle → assets/gallery-5.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-5.jpg" alt="Celebration with Team">
+                </div>
+                <!-- Save photo: Bryce Canyon selfie → assets/gallery-6.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-6.jpg" alt="Adventure and Balance">
+                </div>
+                <!-- Save photo: Universal Studios Christmas → assets/gallery-7.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-7.jpg" alt="Joy in Balance">
+                </div>
+                <!-- Save photo: group of women at colorful restaurant/rainbow arch → assets/gallery-8.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-8.jpg" alt="Team Celebration">
+                </div>
+                <!-- Save photo: two women at outdoor concert → assets/gallery-9.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-9.jpg" alt="Living Life">
+                </div>
+                <!-- Save photo: four women in pool in Cabo → assets/gallery-10.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-10.jpg" alt="Celebrating Success">
+                </div>
+                <!-- Save photo: two women selfie at tropical resort → assets/gallery-11.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-11.jpg" alt="Tropical Adventures">
+                </div>
+                <!-- Save photo: person with dog at Grand Canyon → assets/gallery-12.jpg -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-12.jpg" alt="Grand Canyon Adventures">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-container">
+            <div class="contact-text">
+                <h2 class="section-title light">Let's Connect</h2>
+                <p>Ready to start your journey? Reach out to discuss how we can work together.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="icon">✉️</span>
+                        <a href="mailto:samantha@waypointstrategypartners.com">samantha@waypointstrategypartners.com</a>
+                    </div>
+                    <!-- Add more contact info if available -->
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/xbdaanpr" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <select name="interest">
+                    <option value="">Interested In...</option>
+                    <option value="consulting">Business Consulting</option>
+                    <option value="recruitment">Recruitment Services</option>
+                    <option value="housing">Recovery Housing</option>
+                    <option value="other">Other</option>
+                </select>
+                <textarea rows="5" name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary full-width">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Waypoint Strategy Partners</h3>
+                <p>Navigate Strategy. Reignite Careers.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <a href="coaching.html">Coaching</a>
+                <a href="training.html">Training</a>
+                <a href="course.html">Course</a>
+                <a href="#" class="payment-trigger">Make a Payment</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Waypoint Strategy Partners. All rights reserved. | EIN: 41-2865578</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">Secure Payment</h2>
+            <p class="modal-subtitle">Choose your preferred payment method</p>
+
+            <div class="payment-options">
+                <p><em>Select your preferred payment method below to process your payment securely.</em></p>
+                <a href="INSERT_STRIPE_PAYMENT_LINK_HERE" target="_blank" class="payment-btn stripe">
+                    <span class="icon">💳</span>
+                    Pay with Card (Stripe)
+                </a>
+
+                <a href="INSERT_PAYPAL_ME_LINK_HERE" target="_blank" class="payment-btn paypal">
+                    <span class="icon">🅿️</span>
+                    Pay with PayPal
+                </a>
+
+                <a href="INSERT_VENMO_PROFILE_LINK_HERE" target="_blank" class="payment-btn venmo">
+                    <span class="icon">📱</span>
+                    Pay with Venmo
+                </a>
+            </div>
+
+            <p class="secure-note">🔒 Payments are processed securely. Links will open in a new tab.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

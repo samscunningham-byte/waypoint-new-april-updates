@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coaching Calls | Waypoint Strategy Partners</title>
+    <meta name="description" content="Request an executive coaching call with Waypoint Strategy Partners.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Dark Mode Overrides (Inheriting from global update, but ensuring explicit consistency) -->
+    <style>
+        body {
+            background-color: var(--color-primary-dark);
+        }
+
+        .page-hero {
+            padding-top: calc(var(--spacing-xl) + 60px);
+            padding-bottom: var(--spacing-lg);
+            text-align: center;
+            background: linear-gradient(to bottom, var(--color-primary-dark), var(--color-primary));
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(white 1px, transparent 1px);
+            background-size: 50px 50px;
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .form-section {
+            padding-top: var(--spacing-md);
+            padding-bottom: var(--spacing-xl);
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .custom-form input,
+        .custom-form select,
+        .custom-form textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            margin-bottom: 1rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--color-white);
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+
+        .custom-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .custom-form input::placeholder,
+        .custom-form textarea::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .custom-form select option {
+            background: var(--color-primary);
+            color: var(--color-white);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" style="background-color: rgba(8, 31, 46, 0.95);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="logo-img">
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="roles.html">Open Roles</a></li>
+                <li><a href="index.html#contact" class="btn btn-primary">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="page-hero">
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 class="hero-title">Executive <span class="text-accent">Coaching</span></h1>
+            <p class="hero-subtitle center" style="max-width: 800px; margin: 0 auto;">
+                Schedule a confidential coaching call to navigate your career transition and accelerate your
+                professional goals.
+            </p>
+        </div>
+    </header>
+
+    <!-- Coaching Form Section -->
+    <section class="section form-section">
+        <div class="container">
+            <div class="form-container">
+                <form id="form-coaching" class="custom-form" action="https://formspree.io/f/xbdaanpr" method="POST">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <input type="tel" name="phone" placeholder="Phone Number">
+                    <input type="text" name="role_industry" placeholder="Current Role / Industry" required>
+                    <select name="primary_goal" required>
+                        <option value="" disabled selected>Primary Goal for Coaching</option>
+                        <option value="Career Transition">Career Transition / Job Search</option>
+                        <option value="Executive Presence">Executive Presence & Leadership</option>
+                        <option value="Reputation Management">Reputation Management</option>
+                        <option value="Interview Preparation">Interview Preparation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <select name="timeframe" required>
+                        <option value="" disabled selected>Preferred Timeframe to Start</option>
+                        <option value="Immediately">Immediately</option>
+                        <option value="Within 2 Weeks">Within 2 Weeks</option>
+                        <option value="Within 1 Month">Within 1 Month</option>
+                        <option value="Just Exploring">Just Exploring</option>
+                    </select>
+                    <textarea name="additional_info"
+                        placeholder="Any additional context you'd like to share..."></textarea>
+
+                    <!-- Formspree Subject Mapping -->
+                    <input type="hidden" name="_subject" value="New Coaching Call Request">
+
+                    <button type="submit" class="btn btn-primary full-width center"
+                        style="margin-top: 1rem; padding: 1rem; font-size: 1.05rem;">Request Coaching Call</button>
+                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 1.5rem; text-align: center;">
+                        Your information is kept strictly confidential.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <img src="assets/logo.png" alt="Waypoint Strategy Partners" class="footer-logo">
+                <p>Navigate Recovery. Reignite Careers.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#about">About Samantha</a></li>
+                    <li><a href="index.html#services">Our Services</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                    <li><a href="roles.html">Job Openings</a></li>
+                    <li><a href="coaching.html">Coaching</a></li>
+                    <li><a href="training.html">Corporate Training</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Waypoint Strategy Partners. All rights reserved. | EIN: 41-2865578</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
